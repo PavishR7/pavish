@@ -57,6 +57,21 @@
             color: white;
         }
 
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            transition: 0.3s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
         .hero h2 {
             font-size: 42px;
             margin-bottom: 15px;
@@ -147,6 +162,27 @@
             text-align: center;
             padding: 20px;
         }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .profile-img {
+                width: 140px;
+                height: 140px;
+            }
+
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+        }
     </style>
 </head>
 
@@ -164,6 +200,9 @@
 
     <!-- HERO -->
     <section class="hero">
+        <!-- Add your photo here -->
+        <img src="photo.jpg" alt="Pavish Photo" class="profile-img">
+
         <h2>Hi, I'm Pavish</h2>
         <p>Aspiring AI & Data Science Enthusiast | Machine Learning Learner</p>
     </section>
@@ -186,9 +225,7 @@
             <div class="skill">Python</div>
             <div class="skill">Machine Learning</div>
             <div class="skill">Data Analysis</div>
-            
             <div class="skill">Java</div>
-            
             <div class="skill">HTML & CSS</div>
         </div>
     </section>
